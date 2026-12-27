@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="#projects"><img src="./assets/nav-projects.svg" height="34" alt="Projects"></a>
-  <a href="#competitive-programming"><img src="./assets/nav-cp.svg" height="34" alt="Competitive programming"></a>
-  <a href="#awards-and-hackathons"><img src="./assets/nav-awards.svg" height="34" alt="Awards and hackathons"></a>
-  <a href="#skills"><img src="./assets/nav-skills.svg" height="34" alt="Skills"></a>
+  <a href="#projects"><img src="./assets/nav-projects.svg" height="30" alt="Projects"></a>
+  <a href="#competitive-programming"><img src="./assets/nav-cp.svg" height="30" alt="Competitive programming"></a>
+  <a href="#awards-and-hackathons"><img src="./assets/nav-awards.svg" height="30" alt="Awards and hackathons"></a>
+  <a href="#skills"><img src="./assets/nav-skills.svg" height="30" alt="Skills"></a>
 </p>
 
 ## Projects
