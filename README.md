@@ -1,14 +1,73 @@
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Aryan Patel, AI Engineer. Building AI apps, backend systems and real-time pipelines. 500+ problems solved. WorldQuant silver medal 2026. Focus. Execute. Detach.">
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/truearyan_2517) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aryan-patel-73136a319/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryanpatel.prof25@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/aryan-patel-73136a319/"><img src="./assets/link-linkedin.svg" height="52" alt="LinkedIn"></a>&nbsp;
+  <a href="https://codeforces.com/profile/TRUE_aryan07"><img src="./assets/link-codeforces.svg" height="52" alt="Codeforces"></a>&nbsp;
+  <a href="https://leetcode.com/u/aryanpatel_99/"><img src="./assets/link-leetcode.svg" height="52" alt="LeetCode"></a>&nbsp;
+  <a href="mailto:aryanpatel.prof25@gmail.com"><img src="./assets/link-email.svg" height="52" alt="Email"></a>&nbsp;
+  <a href="https://instagram.com/truearyan_2517"><img src="./assets/link-instagram.svg" height="52" alt="Instagram"></a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+  <a href="#projects"><img src="./assets/nav-projects.svg" height="34" alt="Projects"></a>
+  <a href="#competitive-programming"><img src="./assets/nav-cp.svg" height="34" alt="Competitive programming"></a>
+  <a href="#awards-and-hackathons"><img src="./assets/nav-awards.svg" height="34" alt="Awards and hackathons"></a>
+  <a href="#skills"><img src="./assets/nav-skills.svg" height="34" alt="Skills"></a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=aryan-65548&icon=0&color=0)](https://visitcount.itsvg.in)
+### [SafeSaathi](https://github.com/aryan-65548/SafeSaathi)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+A safety companion for Surat that finds the safer way there, not just the fastest.
+
+<img src="./assets/safesaathi.svg" width="100%" alt="SafeSaathi data flow: reports pass through a Redis stream to a risk worker, then new scores reach the routing engine and every live map.">
+
+- **Risk-aware routing:** in a benchmark of 50 trips on Surat's real road network, the safest route avoided **58%** of the risk for **21%** extra distance. Incident data is synthetic.
+- **Faster search:** cut median route time from 2.19 s to **0.24 s** with SciPy sparse-graph Dijkstra.
+- **Reliable reports:** a Postgres outbox and Redis Streams keep reports safe if Redis goes down, and trust scoring stops one person from faking a danger zone.
+- **Legal assistant:** finds the Indian laws that fit a situation and shows their exact wording.
+
+`Python` `FastAPI` `Next.js` `PostGIS` `Redis` `SciPy` `H3` `Groq`
+
+### [ResearchFlow](https://github.com/aryan-65548/ResearchFlow)
+
+A research assistant for reading, questioning and translating papers.
+
+<img src="./assets/researchflow.svg" width="100%" alt="ResearchFlow data flow: papers are parsed, chunked and embedded into ChromaDB, then the closest passages go to a Groq-hosted LLM for an answer.">
+
+- **Grounded answers:** retrieves the five closest passages, and declines when the paper has nothing relevant.
+- **Translation:** works in **15 languages**, using passages from the paper to keep technical terms right.
+- **Discovery:** searches and imports from arXiv, and recommends papers related to the ones you upload.
+
+`Python` `LangChain` `ChromaDB` `sentence-transformers` `Groq` `Streamlit`
+
+## Competitive programming
+
+<p align="center">
+  <a href="https://codeforces.com/profile/TRUE_aryan07"><img src="./assets/codeforces.svg" width="49%" alt="Codeforces, TRUE_aryan07: rating 1276, peak 1312, Pupil, 36 rated contests, 388 problems solved."></a>
+  <a href="https://leetcode.com/u/aryanpatel_99/"><img src="./assets/leetcode.svg" width="49%" alt="LeetCode, aryanpatel_99: contest rating 1470, 3 contests, 134 solved. 37 easy, 83 medium, 14 hard."></a>
+</p>
+
+<p align="center">
+  <img src="./assets/cp-more.svg" width="100%" alt="500+ problems solved. ICPC 2026. LeetCode 50 Days Badge 2026.">
+</p>
+
+<p align="center"><sub>Stats from 27 December 2026. Select a card to open the live profile.</sub></p>
+
+## Awards and hackathons
+
+<img src="./assets/awards.svg" width="100%" alt="NioHack 26 Innovation Award. WorldQuant silver medal 2026. Qualified for round 2 of Amazon AI for Bharat 2025 and Google Big Code 2025.">
+
+| Built for | Project |
+|---|---|
+| India AI Open 2026 | [Genie](https://github.com/aryan-65548/Genie) |
+| Sarvam AI Year End Hackathon 2026 | [Kathan](https://github.com/aryan-65548/Kathan) |
+| Meta and Hugging Face Hackathon 26 | [prompt-injection-env](https://github.com/aryan-65548/prompt-injection-env) |
+| Kaggle | [Spaceship Titanic](https://github.com/aryan-65548/Spaceship_titanic), [Humidity prediction](https://github.com/aryan-65548/Humidity-prediction-kaggle) |
+
+## Skills
+
+<img src="./assets/skills.svg" width="100%" alt="Languages: Python, C++, C, TypeScript, SQL. AI: LangChain, LlamaIndex, RAG, MCP, Agents, WebSockets. Backend: FastAPI, PostgreSQL, Redis, JWT. Data: NumPy, Pandas, SciPy, Plotly, Matplotlib, Seaborn. Apps and tools: Git, GitHub, Streamlit, Next.js, Sarvam AI. Core: DSA, OS, DBMS, Computer networks, Distributed systems.">
