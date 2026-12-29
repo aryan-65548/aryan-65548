@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aryan-patel-73136a319/"><img src="./assets/link-linkedin.svg" height="52" alt="LinkedIn"></a>&nbsp;
-  <a href="https://codeforces.com/profile/TRUE_aryan07"><img src="./assets/link-codeforces.svg" height="52" alt="Codeforces"></a>&nbsp;
   <a href="https://leetcode.com/u/aryanpatel_99/"><img src="./assets/link-leetcode.svg" height="52" alt="LeetCode"></a>&nbsp;
   <a href="mailto:aryanpatel.prof25@gmail.com"><img src="./assets/link-email.svg" height="52" alt="Email"></a>&nbsp;
   <a href="https://instagram.com/truearyan_2517"><img src="./assets/link-instagram.svg" height="52" alt="Instagram"></a>
@@ -47,7 +46,6 @@ A research assistant for reading, questioning and translating papers.
 ## Competitive programming
 
 <p align="center">
-  <a href="https://codeforces.com/profile/TRUE_aryan07"><img src="./assets/codeforces.svg" width="49%" alt="Codeforces, TRUE_aryan07: rating 1276, peak 1312, Pupil, 36 rated contests, 388 problems solved."></a>
   <a href="https://leetcode.com/u/aryanpatel_99/"><img src="./assets/leetcode.svg" width="49%" alt="LeetCode, aryanpatel_99: contest rating 1470, 3 contests, 134 solved. 37 easy, 83 medium, 14 hard."></a>
 </p>
 
